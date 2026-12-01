@@ -1,0 +1,12 @@
+{
+  "name": "EYEM Havayolları",
+  "callsign": "EMH",
+  "liveries": [
+    {
+      "name": "EYEM Havayolları Standart",
+      "aircraft": "Airbus A350-900",
+      "aircraftId": "2883",
+      "texture": "https://raw.githubusercontent.com/EymenYekta43/EYEMHAVAYOLLARIgeofs/main/a350-900.png"
+    }
+  ]
+}
